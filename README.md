@@ -53,6 +53,34 @@ Potential future improvements include:
 - Deployment through a web dashboard
 - Real-time churn prediction pipelines
 
+## Model Performance & Visualizations
+
+### Customer Churn Distribution
+This visualization highlights the imbalance between customers who stayed and customers who churned. Understanding class distribution was important for evaluating model performance and improving churn recall.
+
+![Customer Churn Distribution](images/customer_churn_distribution.png)
+
+---
+
+### Random Forest Confusion Matrix
+The confusion matrix was used to evaluate prediction quality by comparing actual churn outcomes against model predictions. This helped identify false negatives and opportunities to improve recall performance.
+
+![Confusion Matrix](images/confusion_matrix_random_forest.png)
+
+---
+
+### Model Performance Comparison
+Multiple machine learning models were evaluated and compared using accuracy and churn recall metrics to determine which approach performed best for customer retention analysis.
+
+![Model Comparisons](images/model_comparisons.png)
+
+---
+
+### Top Important Features
+Feature importance analysis identified the variables with the strongest influence on customer churn predictions. Tenure, total charges, and monthly charges were among the most impactful features.
+
+![Feature Importance](images/top_ten_important_features.png)
+
 ## Author
 Cruz Lawrence-Mayes  
 M.S. Data Analytics
